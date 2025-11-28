@@ -71,7 +71,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: sambhavsurthi/inventoryms-k8-backend:latest #💀 change to image name you want
+          image: jeenepallyadiseshu/inventoryms-k8-backend:latest #💀 change to image name you want
           ports:
             - containerPort: 2000
 ---
@@ -110,7 +110,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: sambhavsurthi/inventoryms-k8-frontend:latest  #💀 change to image name you want
+          image: jeenepallyadiseshu/inventoryms-k8-frontend:latest  #💀 change to image name you want
           ports:
             - containerPort: 80
 ---
